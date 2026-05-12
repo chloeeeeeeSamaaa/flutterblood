@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "774624847240",
+    "project_id": "rare-blood-registry",
+    "storage_bucket": "rare-blood-registry.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774624847240:android:77ee6d903095682372063d",
+        "android_client_info": {
+          "package_name": "com.example.blood_donor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "774624847240-j901qiefivdih82sv3hip7hk1hbe1r1l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgWf4FHNPDqSpqPMPS11u4W6zDGLNknLQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "774624847240-j901qiefivdih82sv3hip7hk1hbe1r1l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
